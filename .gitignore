@@ -1,0 +1,14 @@
+# Kunci privat
+kunci_privat.pem
+kunci_privat*
+
+# File terenkripsi
+*.enc
+*.paket
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# File rahasia
+.env
