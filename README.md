@@ -16,9 +16,9 @@ Proyek ini meupakan mplementasi sistem keamanan dan integritas dokumen untuk mem
 - Tarra Afifah Zahra Ghaida		(25031554270)
 
 **Identitas Kunci OpenPGP**
-Nama: Kelompok 8
-Email: 25031554270@mhs.unesa.ac.id
-Fingerprint: 8D31 E9B0 2791 88D0 A44A AE81 36E7 D77A 2601 7AA4
+Nama: kameliatuz zahra
+Email: 25031554263@mhs.unesa.ac.id
+Fingerprint: 0C08 3712 834E D56E 8EB0 7CFE DDFA 4FDA 5FA3 2D15
 
 **Cara Menjalankan**
 1. Buka notebook menggunakan Google Colab atau Jupyter Notebook.
